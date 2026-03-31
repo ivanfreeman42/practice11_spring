@@ -1,0 +1,50 @@
+package my.practice;
+
+import java.util.List;
+
+public class SaleArray {
+    public static List<Sale> saleList = List.of(
+            new Sale("Laptop Pro", 1200, "alice.smith@gmail.com"),
+            new Sale("Smartphone X", 850, "frank.miller@gmail.com"),
+            new Sale("Wireless Earbuds", 150, "charlie.brown@outlook.com"),
+            new Sale("Mechanical Keyboard", 120, "david.wilson@icloud.com"),
+            new Sale("Gaming Mouse", 80, "emma.davis@protonmail.com"),
+            new Sale("Monitor 4K", 450, "frank.miller@gmail.com"),
+            new Sale("External SSD", 200, "grace.lee@yahoo.com"),
+            new Sale("USB-C Hub", 60, "henry.wright@outlook.com"),
+            new Sale("Webcam HD", 95, "isabel.clark@gmail.com"),
+            new Sale("External SSD", 200, "grace.lee@yahoo.com"),
+            new Sale("Office Chair", 300, "jack.lewis@icloud.com"),
+            new Sale("Desk Lamp", 45, "karen.walker@protonmail.com"),
+            new Sale("Power Bank", 55, "liam.hall@gmail.com"),
+            new Sale("External SSD", 200, "grace.lee@yahoo.com"),
+            new Sale("Bluetooth Speaker", 110, "mia.young@yahoo.com"),
+            new Sale("Smartwatch", 250, "noah.king@outlook.com"),
+            new Sale("Graphic Tablet", 350, "olivia.scott@icloud.com"),
+            new Sale("Microphone", 180, "peter.adams@gmail.com"),
+            new Sale("Router Wi-Fi 6", 220, "quinn.baker@yahoo.com"),
+            new Sale("E-reader", 130, "ryan.gonzalez@outlook.com"),
+            new Sale("Drone Mini", 500, "frank.miller@gmail.com"),
+            new Sale("VR Headset", 600, "thomas.carter@icloud.com"),
+            new Sale("Electric Kettle", 40, "frank.miller@gmail.com"),
+            new Sale("Coffee Maker", 150, "victor.perez@gmail.com"),
+            new Sale("Air Purifier", 280, "frank.miller@gmail.com"),
+            new Sale("Fitness Tracker", 90, "xander.robinson@outlook.com"),
+            new Sale("Digital Camera", 750, "yasmine.garcia@icloud.com"),
+            new Sale("Projector", 400, "zachary.martinez@gmail.com"),
+            new Sale("Soundbar", 230, "amber.roberts@yahoo.com"),
+            new Sale("Gaming Console", 499, "blake.thomas@outlook.com"),
+            new Sale("Portable HDD", 85, "claire.moore@gmail.com"),
+            new Sale("Laptop Stand", 35, "derek.taylor@icloud.com"),
+            new Sale("Headphone Stand", 25, "elena.anderson@protonmail.com"),
+            new Sale("Cable Organizer", 15, "felix.thomas@gmail.com"),
+            new Sale("Smart Bulb Set", 70, "gina.jackson@yahoo.com"),
+            new Sale("Action Camera", 320, "hunter.white@outlook.com"),
+            new Sale("Electric Scooter", 550, "derek.taylor@icloud.com"),
+            new Sale("Backpack", 75, "jason.stone@gmail.com"),
+            new Sale("Humidifier", 65, "derek.taylor@icloud.com"),
+            new Sale("Tablet Pen", 99, "leo.brooks@outlook.com"),
+            new Sale("Video Capture Card", 160, "maya.hart@gmail.com"),
+            new Sale("Security Camera", 140, "nolan.gray@icloud.com")
+    );
+}
